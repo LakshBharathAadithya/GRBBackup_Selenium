@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="Regression Tests CMS">
+    <test name="Tests Add Product CMS">
+        <classes>
+            <class name="Idit.Common.Tests.CommonTests"/>
+        </classes>
+    </test>
+</suite>
