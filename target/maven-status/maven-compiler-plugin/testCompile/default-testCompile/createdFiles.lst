@@ -1,0 +1,9 @@
+Idit\Common\Constants\CommonConstants.class
+Idit\Common\Tests\CommonTests.class
+Idit\Common\Pages\LoginPage.class
+Idit\Common\Pages\HomePage.class
+Idit\Common\Pages\MainSearchPage.class
+Idit\Common\Utils\CommonPage.class
+Idit\Common\Utils\StringUtils.class
+Idit\Common\Utils\CommonUtils.class
+TestRunner\BaseTest.class

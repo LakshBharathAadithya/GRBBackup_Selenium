@@ -3,6 +3,7 @@ package WebUI;
 import Constants.FrameworkConstants;
 import DriverFactory.DriverManager;
 import Utils.Logutils;
+import lombok.extern.java.Log;
 import org.openqa.selenium.*;
 import org.openqa.selenium.support.ui.ExpectedCondition;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -85,6 +86,7 @@ public class Waitutils {
      */
     public static WebElement waitForElementToBeClickable(By by) {
         try {
+            Logutils.info("Waiting for an Element to be clickable "+ by.toString());
             WebDriverWait wait = new WebDriverWait(getDriver(), Duration.ofSeconds(FrameworkConstants.EXPLICIT_WAIT));
             return wait.until(ExpectedConditions.elementToBeClickable(by));
         } catch (Throwable error) {
@@ -118,6 +120,7 @@ public class Waitutils {
      */
     public static WebElement waitForElementToBeVisible(By by) {
         try {
+            Logutils.info("Waiting for an Element to be visible"+ by.toString());
             WebDriverWait wait = new WebDriverWait(getDriver(), Duration.ofSeconds(FrameworkConstants.EXPLICIT_WAIT));
             return wait.until(ExpectedConditions.visibilityOfElementLocated(by));
         } catch (Throwable error) {
@@ -203,6 +206,7 @@ public class Waitutils {
             Logutils.info("Wait For Ajax to finish timed out", e);
         }
     }
+
     /**
      //     * Get the javascript executor
      //     *
@@ -212,74 +216,19 @@ public class Waitutils {
         return (JavascriptExecutor) getDriver();
     }
 
-//    /**
-//     * Set Window Size
-//     *
-//     * @param widthPixel
-//     * @param heightPixel
-//     */
-//    public static void setWindowSize(int widthPixel, int heightPixel) {
-//        getDriver().manage().window().setSize(new Dimension(widthPixel, heightPixel));
-//    }
-//
-//    /**
-//     * Maximize the window
-//     */
-//    public static void maximizeWindow() {
-//        getDriver().manage().window().maximize();
-//    }
-//
-//    /**
-//     * Get the javascript executor
-//     *
-//     * @return
-//     */
-//    public static JavascriptExecutor getJavaScriptExecutor() {
-//        return (JavascriptExecutor) getDriver();
-//    }
-//
-//    /**
-//     * Get Web Element
-//     *
-//     * @param by
-//     * @return
-//     */
-//    public static WebElement getWebElement(By by) {
-//        return getDriver().findElement(by);
-//    }
-//
-//    /**
-//     * Get list of Web Elements found on Web page for same locator
-//     *
-//     * @param by
-//     * @return
-//     */
-//    public List<WebElement> getWebElements(By by) {
-//        return this.driver.findElements(by);
-//    }
-//
-//    /**
-//     * Get Page Title
-//     *
-//     * @return
-//     */
-//    public String getPageTitle() {
-//        this.smartWait();
-//        String title = this.driver.getTitle();
-//        Logutils.info("Tile of Page is :" + title);
-//        return title;
-//    }
-//
-//    /**
-//     * Verify Page Title
-//     *
-//     * @param expectedTitle
-//     * @return
-//     */
-//    public  boolean verifyPageTitle(String expectedTitle) {
-//        smartWait();
-//        String actualTitle = getPageTitle();
-//        return expectedTitle.equals(actualTitle);
-//    }
+
+    public static void waitForInvisibleOfElement(By locator) {
+        try {
+            WebDriverWait wait = new WebDriverWait(getDriver(), Duration.ofSeconds(FrameworkConstants.EXPLICIT_WAIT));
+            wait.until(ExpectedConditions.invisibilityOfElementLocated(locator));
+        } catch (TimeoutException error) {
+            Logutils.error("❌ The element with locator " + locator.toString() + " is Still visible.");
+        }
+    }
+
+    public static void removeAdsFromWebPage() {
+        getJavaScriptExecutor().executeScript(
+                "document.querySelectorAll('iframe[id^=\"aswift_\"]').forEach(e => e.remove());");
+    }
 
 }

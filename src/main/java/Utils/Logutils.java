@@ -1,13 +1,13 @@
 package Utils;
 
-import org.apache.logging.log4j.LogManager;
-import org.apache.logging.log4j.Logger;
-import org.apache.logging.log4j.ThreadContext;
+import org.apache.logging.log4j.*;
 
 
 public class Logutils{
 
     private static final Logger logger = LogManager.getLogger();
+    private static final Marker BANNER_MARKER = MarkerManager.getMarker("BANNER");
+
 
     public static Logger getCurrentLog() {
         return logger;
@@ -23,19 +23,23 @@ public class Logutils{
     }
 
     public static void info(Object message) {
-        getCurrentLog().info( message);
+        logger.info( message);
+    }
+
+    public static void bannerInfo(Object message) {
+        getCurrentLog().info(BANNER_MARKER, message);
     }
 
     public static void info(Object message, Throwable t) {
-        getCurrentLog().info( message, t);
+        logger.info( message, t);
     }
 
     public static void error(Object message) {
-        getCurrentLog().info(getClassInfo() + message);
+        logger.info(getClassInfo() + message);
     }
 
     public static void error(Object message, Throwable t) {
-        getCurrentLog().error(getClassInfo() + message, t);
+        logger.error(getClassInfo() + message, t);
     }
 
     public static void debug(Object message) {
@@ -58,14 +62,14 @@ public class Logutils{
         testCaseName = testCaseName.replaceAll("[^a-zA-Z0-9]",
                 "_").replaceAll("_+","_");
         ThreadContext.put("logFilename", testCaseName);
-        info("**********************************************************************");
-        info("\t\t\t--  "+testCaseName.toUpperCase()+" - STARTED  --");
-        info("**********************************************************************");
+        bannerInfo("*****************************************************************************************");
+        bannerInfo("\t\t\t--  "+testCaseName.toUpperCase()+" - STARTED  --");
+        bannerInfo("*****************************************************************************************");
     }
 
     public static void endTestCase(String testCaseName, String status) {
-        info("*****************************************************************************************");;
-        info("\t\t\t--  "+testCaseName.toUpperCase()+" - "+status+"  --");
-        info("*****************************************************************************************");
+        bannerInfo("*****************************************************************************************");
+        bannerInfo("\t\t\t--  "+testCaseName.toUpperCase()+" - "+status+"  --");
+        bannerInfo("*****************************************************************************************");
     }
 }

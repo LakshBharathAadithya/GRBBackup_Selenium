@@ -1,402 +1,460 @@
-[INFO ] 2025-09-04 00:10:36.268 - Utils.Logutils.startTestCase:61 - **********************************************************************
-[INFO ] 2025-09-04 00:10:36.325 - Utils.Logutils.startTestCase:62 - 
-[INFO ] 2025-09-04 00:10:36.327 - Utils.Logutils.startTestCase:63 - 			--{  TEST1 - STARTS  }--
-[INFO ] 2025-09-04 00:10:36.328 - Utils.Logutils.startTestCase:64 - 
-[INFO ] 2025-09-04 00:10:36.329 - Utils.Logutils.startTestCase:65 - **********************************************************************
-[INFO ] 2025-09-04 00:10:47.623 - WebUI.EditBoxActions.fillText:40 - Entering text Administrator on the edit box UserName
-[INFO ] 2025-09-04 00:10:47.640 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickableBy.cssSelector: [id='UserName']
-[INFO ] 2025-09-04 00:10:47.949 - WebUI.EditBoxActions.fillText:40 - Entering text 1111 on the edit box Password
-[INFO ] 2025-09-04 00:10:47.950 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickableBy.cssSelector: [id='Password']
-[INFO ] 2025-09-04 00:10:48.144 - WebUI.UIActions.click:76 - Clicking on Element Login
-[INFO ] 2025-09-04 00:10:48.145 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickableBy.id: Login
-[INFO ] 2025-09-04 00:10:48.614 - Utils.Logutils.endTestCase:69 - *****************************************************************************************
-[INFO ] 2025-09-04 00:10:48.616 - Utils.Logutils.endTestCase:70 - 
-[INFO ] 2025-09-04 00:10:48.618 - Utils.Logutils.endTestCase:71 - 			--{  TEST1 - passed  }--
-[INFO ] 2025-09-04 00:10:48.619 - Utils.Logutils.endTestCase:72 - 
-[INFO ] 2025-09-04 00:10:48.620 - Utils.Logutils.endTestCase:73 - *****************************************************************************************
-[INFO ] 2025-09-04 00:10:49.392 - Utils.Logutils.startTestCase:61 - **********************************************************************
-[INFO ] 2025-09-04 00:10:49.393 - Utils.Logutils.startTestCase:62 - 
-[INFO ] 2025-09-04 00:10:49.394 - Utils.Logutils.startTestCase:63 - 			--{  TEST1 - STARTS  }--
-[INFO ] 2025-09-04 00:10:49.394 - Utils.Logutils.startTestCase:64 - 
-[INFO ] 2025-09-04 00:10:49.395 - Utils.Logutils.startTestCase:65 - **********************************************************************
-[INFO ] 2025-09-04 00:11:15.883 - Utils.Logutils.endTestCase:69 - *****************************************************************************************
-[INFO ] 2025-09-04 00:11:15.884 - Utils.Logutils.endTestCase:70 - 
-[INFO ] 2025-09-04 00:11:15.884 - Utils.Logutils.endTestCase:71 - 			--{  TEST1 - passed  }--
-[INFO ] 2025-09-04 00:11:15.885 - Utils.Logutils.endTestCase:72 - 
-[INFO ] 2025-09-04 00:11:15.885 - Utils.Logutils.endTestCase:73 - *****************************************************************************************
-[INFO ] 2025-09-04 00:28:04.932 - Utils.Logutils.startTestCase:61 - **********************************************************************
-[INFO ] 2025-09-04 00:28:04.959 - Utils.Logutils.startTestCase:62 - 
-[INFO ] 2025-09-04 00:28:04.960 - Utils.Logutils.startTestCase:63 - 			--{  TEST1 - STARTS  }--
-[INFO ] 2025-09-04 00:28:04.960 - Utils.Logutils.startTestCase:64 - 
-[INFO ] 2025-09-04 00:28:04.960 - Utils.Logutils.startTestCase:65 - **********************************************************************
-[INFO ] 2025-09-04 00:28:13.416 - WebUI.EditBoxActions.fillText:40 - Entering text Administrator on the edit box UserName
-[INFO ] 2025-09-04 00:28:13.423 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickableBy.cssSelector: [id='UserName']
-[INFO ] 2025-09-04 00:28:13.592 - WebUI.EditBoxActions.fillText:40 - Entering text 1111 on the edit box Password
-[INFO ] 2025-09-04 00:28:13.592 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickableBy.cssSelector: [id='Password']
-[INFO ] 2025-09-04 00:28:13.720 - WebUI.UIActions.click:76 - Clicking on Element Login
-[INFO ] 2025-09-04 00:28:13.720 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickableBy.id: Login
-[INFO ] 2025-09-04 00:28:14.123 - Utils.Logutils.endTestCase:69 - *****************************************************************************************
-[INFO ] 2025-09-04 00:28:14.124 - Utils.Logutils.endTestCase:70 - 
-[INFO ] 2025-09-04 00:28:14.125 - Utils.Logutils.endTestCase:71 - 			--{  TEST1 - passed  }--
-[INFO ] 2025-09-04 00:28:14.125 - Utils.Logutils.endTestCase:72 - 
-[INFO ] 2025-09-04 00:28:14.126 - Utils.Logutils.endTestCase:73 - *****************************************************************************************
-[INFO ] 2025-09-04 00:34:10.567 - Utils.Logutils.startTestCase:61 - **********************************************************************
-[INFO ] 2025-09-04 00:34:10.591 - Utils.Logutils.startTestCase:62 - 
-[INFO ] 2025-09-04 00:34:10.591 - Utils.Logutils.startTestCase:63 - 			--{  TEST1 - STARTS  }--
-[INFO ] 2025-09-04 00:34:10.593 - Utils.Logutils.startTestCase:64 - 
-[INFO ] 2025-09-04 00:34:10.593 - Utils.Logutils.startTestCase:65 - **********************************************************************
-[INFO ] 2025-09-04 00:34:18.000 - WebUI.EditBoxActions.fillText:40 - Entering text Administrator on the edit box UserName
-[INFO ] 2025-09-04 00:34:18.004 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickableBy.cssSelector: [id='UserName']
-[INFO ] 2025-09-04 00:34:18.387 - WebUI.EditBoxActions.fillText:40 - Entering text 1111 on the edit box Password
-[INFO ] 2025-09-04 00:34:18.388 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickableBy.cssSelector: [id='Password']
-[INFO ] 2025-09-04 00:34:18.535 - WebUI.UIActions.click:76 - Clicking on Element Login
-[INFO ] 2025-09-04 00:34:18.536 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickableBy.id: Login
-[INFO ] 2025-09-04 00:34:19.006 - Utils.Logutils.endTestCase:69 - *****************************************************************************************
-[INFO ] 2025-09-04 00:34:19.007 - Utils.Logutils.endTestCase:70 - 
-[INFO ] 2025-09-04 00:34:19.007 - Utils.Logutils.endTestCase:71 - 			--{  TEST1 - passed  }--
-[INFO ] 2025-09-04 00:34:19.008 - Utils.Logutils.endTestCase:72 - 
-[INFO ] 2025-09-04 00:34:19.008 - Utils.Logutils.endTestCase:73 - *****************************************************************************************
-[INFO ] 2025-09-04 00:39:47.398 - Utils.Logutils.startTestCase:61 - **********************************************************************
-[INFO ] 2025-09-04 00:39:47.429 - Utils.Logutils.startTestCase:62 - 
-[INFO ] 2025-09-04 00:39:47.429 - Utils.Logutils.startTestCase:63 - 			--{  TEST1 - STARTS  }--
-[INFO ] 2025-09-04 00:39:47.429 - Utils.Logutils.startTestCase:64 - 
-[INFO ] 2025-09-04 00:39:47.430 - Utils.Logutils.startTestCase:65 - **********************************************************************
-[INFO ] 2025-09-04 00:40:18.214 - WebUI.EditBoxActions.fillText:40 - Entering text Administrator on the edit box UserName
-[INFO ] 2025-09-04 00:42:57.049 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickable By.cssSelector: [id='UserName']
-[INFO ] 2025-09-04 00:42:57.224 - WebUI.EditBoxActions.fillText:40 - Entering text 1111 on the edit box Password
-[INFO ] 2025-09-04 00:42:57.226 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickable By.cssSelector: [id='Password']
-[INFO ] 2025-09-04 00:42:57.368 - WebUI.UIActions.click:76 - Clicking on Element Login
-[INFO ] 2025-09-04 00:42:57.369 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickable By.id: Login
-[INFO ] 2025-09-04 00:43:15.350 - Utils.Logutils.startTestCase:61 - **********************************************************************
-[INFO ] 2025-09-04 00:43:15.443 - Utils.Logutils.startTestCase:62 - 
-[INFO ] 2025-09-04 00:43:15.445 - Utils.Logutils.startTestCase:63 - 			--{  TEST1 - STARTS  }--
-[INFO ] 2025-09-04 00:43:15.446 - Utils.Logutils.startTestCase:64 - 
-[INFO ] 2025-09-04 00:43:15.448 - Utils.Logutils.startTestCase:65 - **********************************************************************
-[INFO ] 2025-09-04 00:43:38.192 - WebUI.EditBoxActions.fillText:40 - Entering text Administrator on the edit box UserName
-[INFO ] 2025-09-04 00:44:32.361 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickable By.cssSelector: [id='UserName']
-[INFO ] 2025-09-04 00:45:19.918 - Utils.Logutils.startTestCase:61 - **********************************************************************
-[INFO ] 2025-09-04 00:45:19.990 - Utils.Logutils.startTestCase:62 - 
-[INFO ] 2025-09-04 00:45:19.991 - Utils.Logutils.startTestCase:63 - 			--{  TEST1 - STARTS  }--
-[INFO ] 2025-09-04 00:45:19.992 - Utils.Logutils.startTestCase:64 - 
-[INFO ] 2025-09-04 00:45:19.993 - Utils.Logutils.startTestCase:65 - **********************************************************************
-[INFO ] 2025-09-04 00:45:31.937 - WebUI.EditBoxActions.fillText:40 - Entering text Administrator on the edit box UserName
-[ERROR] 2025-09-04 00:45:31.971 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickable By.cssSelector: [id='UserName']
-java.lang.ExceptionInInitializerError: null
-	at WebUI.Waitutils.waitForElementToBeClickable(Waitutils.java:86) [classes/:?]
-	at WebUI.EditBoxActions.fillText(EditBoxActions.java:41) [classes/:?]
-	at Idit.Common.Pages.LoginPage.login(LoginPage.java:19) [test-classes/:?]
-	at Idit.Common.Tests.CommonTests.loginTest(CommonTests.java:20) [test-classes/:?]
-	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
-	at java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) [testng-7.7.0.jar:7.7.0]
-	at java.util.ArrayList.forEach(ArrayList.java:1604) [?:?]
-	at org.testng.TestRunner.privateRun(TestRunner.java:829) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestRunner.run(TestRunner.java:602) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:437) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.run(SuiteRunner.java:330) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1176) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuites(TestNG.java:1099) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.run(TestNG.java:1067) [testng-7.7.0.jar:7.7.0]
-	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65) [testng-rt.jar:?]
-	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105) [testng-rt.jar:?]
-Caused by: java.lang.NumberFormatException: For input string: "30;"
-	at java.lang.NumberFormatException.forInputString(NumberFormatException.java:67) ~[?:?]
-	at java.lang.Integer.parseInt(Integer.java:564) ~[?:?]
-	at java.lang.Integer.parseInt(Integer.java:661) ~[?:?]
-	at Constants.FrameworkConstants.<clinit>(FrameworkConstants.java:10) ~[classes/:?]
-	... 29 more
-[INFO ] 2025-09-04 00:45:32.657 - WebUI.EditBoxActions.fillText:40 - Entering text 1111 on the edit box Password
-[ERROR] 2025-09-04 00:45:32.661 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickable By.cssSelector: [id='Password']
-java.lang.NoClassDefFoundError: Could not initialize class Constants.FrameworkConstants
-	at WebUI.Waitutils.waitForElementToBeClickable(Waitutils.java:86) [classes/:?]
-	at WebUI.EditBoxActions.fillText(EditBoxActions.java:41) [classes/:?]
-	at Idit.Common.Pages.LoginPage.login(LoginPage.java:20) [test-classes/:?]
-	at Idit.Common.Tests.CommonTests.loginTest(CommonTests.java:20) [test-classes/:?]
-	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
-	at java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) [testng-7.7.0.jar:7.7.0]
-	at java.util.ArrayList.forEach(ArrayList.java:1604) [?:?]
-	at org.testng.TestRunner.privateRun(TestRunner.java:829) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestRunner.run(TestRunner.java:602) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:437) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.run(SuiteRunner.java:330) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1176) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuites(TestNG.java:1099) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.run(TestNG.java:1067) [testng-7.7.0.jar:7.7.0]
-	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65) [testng-rt.jar:?]
-	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105) [testng-rt.jar:?]
-Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NumberFormatException: For input string: "30;" [in thread "main"]
-	at java.lang.NumberFormatException.forInputString(NumberFormatException.java:67) ~[?:?]
-	at java.lang.Integer.parseInt(Integer.java:564) ~[?:?]
-	at java.lang.Integer.parseInt(Integer.java:661) ~[?:?]
-	at Constants.FrameworkConstants.<clinit>(FrameworkConstants.java:10) ~[classes/:?]
-	at WebUI.Waitutils.waitForElementToBeClickable(Waitutils.java:86) ~[classes/:?]
-	at WebUI.EditBoxActions.fillText(EditBoxActions.java:41) ~[classes/:?]
-	at Idit.Common.Pages.LoginPage.login(LoginPage.java:19) ~[test-classes/:?]
-	... 26 more
-[INFO ] 2025-09-04 00:45:33.346 - WebUI.UIActions.click:76 - Clicking on Element Login
-[ERROR] 2025-09-04 00:45:33.350 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickable By.id: Login
-java.lang.NoClassDefFoundError: Could not initialize class Constants.FrameworkConstants
-	at WebUI.Waitutils.waitForElementToBeClickable(Waitutils.java:86) [classes/:?]
-	at WebUI.UIActions.click(UIActions.java:77) [classes/:?]
-	at Idit.Common.Pages.LoginPage.login(LoginPage.java:21) [test-classes/:?]
-	at Idit.Common.Tests.CommonTests.loginTest(CommonTests.java:20) [test-classes/:?]
-	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
-	at java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) [testng-7.7.0.jar:7.7.0]
-	at java.util.ArrayList.forEach(ArrayList.java:1604) [?:?]
-	at org.testng.TestRunner.privateRun(TestRunner.java:829) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestRunner.run(TestRunner.java:602) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:437) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.run(SuiteRunner.java:330) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1176) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuites(TestNG.java:1099) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.run(TestNG.java:1067) [testng-7.7.0.jar:7.7.0]
-	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65) [testng-rt.jar:?]
-	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105) [testng-rt.jar:?]
-Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NumberFormatException: For input string: "30;" [in thread "main"]
-	at java.lang.NumberFormatException.forInputString(NumberFormatException.java:67) ~[?:?]
-	at java.lang.Integer.parseInt(Integer.java:564) ~[?:?]
-	at java.lang.Integer.parseInt(Integer.java:661) ~[?:?]
-	at Constants.FrameworkConstants.<clinit>(FrameworkConstants.java:10) ~[classes/:?]
-	at WebUI.Waitutils.waitForElementToBeClickable(Waitutils.java:86) ~[classes/:?]
-	at WebUI.EditBoxActions.fillText(EditBoxActions.java:41) ~[classes/:?]
-	at Idit.Common.Pages.LoginPage.login(LoginPage.java:19) ~[test-classes/:?]
-	... 26 more
-[INFO ] 2025-09-04 00:45:43.625 - Utils.Logutils.endTestCase:69 - *****************************************************************************************
-[INFO ] 2025-09-04 00:45:43.628 - Utils.Logutils.endTestCase:70 - 
-[INFO ] 2025-09-04 00:45:43.630 - Utils.Logutils.endTestCase:71 - 			--{  TEST1 - passed  }--
-[INFO ] 2025-09-04 00:45:43.632 - Utils.Logutils.endTestCase:72 - 
-[INFO ] 2025-09-04 00:45:43.634 - Utils.Logutils.endTestCase:73 - *****************************************************************************************
-[INFO ] 2025-09-04 00:57:11.502 - Utils.Logutils.startTestCase:61 - **********************************************************************
-[INFO ] 2025-09-04 00:57:11.529 - Utils.Logutils.startTestCase:62 - 
-[INFO ] 2025-09-04 00:57:11.529 - Utils.Logutils.startTestCase:63 - 			--{  TEST1 - STARTS  }--
-[INFO ] 2025-09-04 00:57:11.530 - Utils.Logutils.startTestCase:64 - 
-[INFO ] 2025-09-04 00:57:11.530 - Utils.Logutils.startTestCase:65 - **********************************************************************
-[INFO ] 2025-09-04 00:57:19.023 - WebUI.EditBoxActions.fillText:40 - Entering text Administrator on the edit box UserName
-[ERROR] 2025-09-04 00:57:19.031 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickable By.cssSelector: [id='UserName']
-java.lang.ExceptionInInitializerError: null
-	at WebUI.Waitutils.waitForElementToBeClickable(Waitutils.java:86) [classes/:?]
-	at WebUI.EditBoxActions.fillText(EditBoxActions.java:41) [classes/:?]
-	at Idit.Common.Pages.LoginPage.login(LoginPage.java:19) [test-classes/:?]
-	at Idit.Common.Tests.CommonTests.loginTest(CommonTests.java:20) [test-classes/:?]
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) [testng-7.7.0.jar:7.7.0]
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604) [?:?]
-	at org.testng.TestRunner.privateRun(TestRunner.java:829) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestRunner.run(TestRunner.java:602) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:437) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.run(SuiteRunner.java:330) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1176) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuites(TestNG.java:1099) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.run(TestNG.java:1067) [testng-7.7.0.jar:7.7.0]
-	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155) [surefire-testng-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169) [surefire-testng-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88) [surefire-testng-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137) [surefire-testng-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.2.5.jar:3.2.5]
-Caused by: java.lang.NumberFormatException: For input string: "30;"
-	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67) ~[?:?]
-	at java.base/java.lang.Integer.parseInt(Integer.java:564) ~[?:?]
-	at java.base/java.lang.Integer.parseInt(Integer.java:661) ~[?:?]
-	at Constants.FrameworkConstants.<clinit>(FrameworkConstants.java:10) ~[classes/:?]
-	... 35 more
-[INFO ] 2025-09-04 00:57:19.184 - WebUI.EditBoxActions.fillText:40 - Entering text 1111 on the edit box Password
-[ERROR] 2025-09-04 00:57:19.184 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickable By.cssSelector: [id='Password']
-java.lang.NoClassDefFoundError: Could not initialize class Constants.FrameworkConstants
-	at WebUI.Waitutils.waitForElementToBeClickable(Waitutils.java:86) [classes/:?]
-	at WebUI.EditBoxActions.fillText(EditBoxActions.java:41) [classes/:?]
-	at Idit.Common.Pages.LoginPage.login(LoginPage.java:20) [test-classes/:?]
-	at Idit.Common.Tests.CommonTests.loginTest(CommonTests.java:20) [test-classes/:?]
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) [testng-7.7.0.jar:7.7.0]
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604) [?:?]
-	at org.testng.TestRunner.privateRun(TestRunner.java:829) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestRunner.run(TestRunner.java:602) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:437) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.run(SuiteRunner.java:330) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1176) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuites(TestNG.java:1099) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.run(TestNG.java:1067) [testng-7.7.0.jar:7.7.0]
-	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155) [surefire-testng-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169) [surefire-testng-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88) [surefire-testng-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137) [surefire-testng-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.2.5.jar:3.2.5]
-Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NumberFormatException: For input string: "30;" [in thread "main"]
-	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67) ~[?:?]
-	at java.base/java.lang.Integer.parseInt(Integer.java:564) ~[?:?]
-	at java.base/java.lang.Integer.parseInt(Integer.java:661) ~[?:?]
-	at Constants.FrameworkConstants.<clinit>(FrameworkConstants.java:10) ~[classes/:?]
-	at WebUI.Waitutils.waitForElementToBeClickable(Waitutils.java:86) ~[classes/:?]
-	at WebUI.EditBoxActions.fillText(EditBoxActions.java:41) ~[classes/:?]
-	at Idit.Common.Pages.LoginPage.login(LoginPage.java:19) ~[test-classes/:?]
-	... 32 more
-[INFO ] 2025-09-04 00:57:19.316 - WebUI.UIActions.click:76 - Clicking on Element Login
-[ERROR] 2025-09-04 00:57:19.317 - WebUI.Waitutils.waitForElementToBeClickable:89 - ❌ Timeout for waiting for an element to be clickable By.id: Login
-java.lang.NoClassDefFoundError: Could not initialize class Constants.FrameworkConstants
-	at WebUI.Waitutils.waitForElementToBeClickable(Waitutils.java:86) [classes/:?]
-	at WebUI.UIActions.click(UIActions.java:77) [classes/:?]
-	at Idit.Common.Pages.LoginPage.login(LoginPage.java:21) [test-classes/:?]
-	at Idit.Common.Tests.CommonTests.loginTest(CommonTests.java:20) [test-classes/:?]
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) [testng-7.7.0.jar:7.7.0]
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) [testng-7.7.0.jar:7.7.0]
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604) [?:?]
-	at org.testng.TestRunner.privateRun(TestRunner.java:829) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestRunner.run(TestRunner.java:602) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:437) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunner.run(SuiteRunner.java:330) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.7.0.jar:7.7.0]
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1176) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.runSuites(TestNG.java:1099) [testng-7.7.0.jar:7.7.0]
-	at org.testng.TestNG.run(TestNG.java:1067) [testng-7.7.0.jar:7.7.0]
-	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155) [surefire-testng-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169) [surefire-testng-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88) [surefire-testng-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137) [surefire-testng-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.2.5.jar:3.2.5]
-	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.2.5.jar:3.2.5]
-Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NumberFormatException: For input string: "30;" [in thread "main"]
-	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67) ~[?:?]
-	at java.base/java.lang.Integer.parseInt(Integer.java:564) ~[?:?]
-	at java.base/java.lang.Integer.parseInt(Integer.java:661) ~[?:?]
-	at Constants.FrameworkConstants.<clinit>(FrameworkConstants.java:10) ~[classes/:?]
-	at WebUI.Waitutils.waitForElementToBeClickable(Waitutils.java:86) ~[classes/:?]
-	at WebUI.EditBoxActions.fillText(EditBoxActions.java:41) ~[classes/:?]
-	at Idit.Common.Pages.LoginPage.login(LoginPage.java:19) ~[test-classes/:?]
-	... 32 more
-[INFO ] 2025-09-04 00:57:19.743 - Utils.Logutils.endTestCase:69 - *****************************************************************************************
-[INFO ] 2025-09-04 00:57:19.744 - Utils.Logutils.endTestCase:70 - 
-[INFO ] 2025-09-04 00:57:19.744 - Utils.Logutils.endTestCase:71 - 			--{  TEST1 - passed  }--
-[INFO ] 2025-09-04 00:57:19.745 - Utils.Logutils.endTestCase:72 - 
-[INFO ] 2025-09-04 00:57:19.746 - Utils.Logutils.endTestCase:73 - *****************************************************************************************
-[INFO ] 2025-09-04 00:57:20.146 - Utils.Logutils.startTestCase:61 - **********************************************************************
-[INFO ] 2025-09-04 00:57:20.147 - Utils.Logutils.startTestCase:62 - 
-[INFO ] 2025-09-04 00:57:20.149 - Utils.Logutils.startTestCase:63 - 			--{  TEST1 - STARTS  }--
-[INFO ] 2025-09-04 00:57:20.151 - Utils.Logutils.startTestCase:64 - 
-[INFO ] 2025-09-04 00:57:20.153 - Utils.Logutils.startTestCase:65 - **********************************************************************
-[INFO ] 2025-09-04 00:57:46.481 - Utils.Logutils.endTestCase:69 - *****************************************************************************************
-[INFO ] 2025-09-04 00:57:46.481 - Utils.Logutils.endTestCase:70 - 
-[INFO ] 2025-09-04 00:57:46.482 - Utils.Logutils.endTestCase:71 - 			--{  TEST1 - passed  }--
-[INFO ] 2025-09-04 00:57:46.483 - Utils.Logutils.endTestCase:72 - 
-[INFO ] 2025-09-04 00:57:46.483 - Utils.Logutils.endTestCase:73 - *****************************************************************************************
-[INFO ] 2025-09-04 00:59:31.845 - Utils.Logutils.startTestCase:61 - **********************************************************************
-[INFO ] 2025-09-04 00:59:31.999 - Utils.Logutils.startTestCase:62 - 
-[INFO ] 2025-09-04 00:59:32.002 - Utils.Logutils.startTestCase:63 - 			--{  TEST1 - STARTS  }--
-[INFO ] 2025-09-04 00:59:32.004 - Utils.Logutils.startTestCase:64 - 
-[INFO ] 2025-09-04 00:59:32.006 - Utils.Logutils.startTestCase:65 - **********************************************************************
-[INFO ] 2025-09-04 00:59:49.807 - WebUI.EditBoxActions.fillText:40 - Entering text Administrator on the edit box UserName
-[INFO ] 2025-09-04 00:59:50.666 - WebUI.EditBoxActions.fillText:40 - Entering text 1111 on the edit box Password
-[INFO ] 2025-09-04 00:59:51.680 - WebUI.UIActions.click:76 - Clicking on Element Login
-[INFO ] 2025-09-04 01:00:00.810 - Utils.Logutils.endTestCase:69 - *****************************************************************************************
-[INFO ] 2025-09-04 01:00:00.811 - Utils.Logutils.endTestCase:70 - 
-[INFO ] 2025-09-04 01:00:00.813 - Utils.Logutils.endTestCase:71 - 			--{  TEST1 - passed  }--
-[INFO ] 2025-09-04 01:00:00.813 - Utils.Logutils.endTestCase:72 - 
-[INFO ] 2025-09-04 01:00:00.814 - Utils.Logutils.endTestCase:73 - *****************************************************************************************
-[INFO ] 2025-09-06 13:07:11.332 - **********************************************************************
-[INFO ] 2025-09-06 13:07:11.388 - 
-[INFO ] 2025-09-06 13:07:11.388 - 			--{  TEST1 - STARTS  }--
-[INFO ] 2025-09-06 13:07:11.389 - 
-[INFO ] 2025-09-06 13:07:11.389 - **********************************************************************
-[INFO ] 2025-09-06 13:07:26.620 - Entering text Administrator on the edit box UserName
-[INFO ] 2025-09-06 13:07:27.039 - Entering text 1111 on the edit box Password
-[INFO ] 2025-09-06 13:07:27.307 - Clicking on Element Login
-[INFO ] 2025-09-06 13:07:42.350 - *****************************************************************************************
-[INFO ] 2025-09-06 13:07:42.350 - 
-[INFO ] 2025-09-06 13:07:42.351 - 			--{  TEST1 - passed  }--
-[INFO ] 2025-09-06 13:07:42.351 - 
-[INFO ] 2025-09-06 13:07:42.352 - *****************************************************************************************
-[INFO ] 2025-09-06 19:00:18.044 - **********************************************************************
-[INFO ] 2025-09-06 19:00:18.106 - 			--  TEST1 - STARTED  --
-[INFO ] 2025-09-06 19:00:18.106 - **********************************************************************
-[INFO ] 2025-09-06 19:03:13.330 - **********************************************************************
-[INFO ] 2025-09-06 19:03:13.365 - 			--  TEST1 - STARTED  --
-[INFO ] 2025-09-06 19:03:13.365 - **********************************************************************
-[INFO ] 2025-09-06 19:03:25.416 - Entering text Administrator on the edit box UserName
-[INFO ] 2025-09-06 19:03:25.613 - Entering text 1111 on the edit box Password
-[INFO ] 2025-09-06 19:03:25.780 - Clicking on Element Login
-[INFO ] 2025-09-06 19:03:32.975 - *****************************************************************************************
-[INFO ] 2025-09-06 19:03:32.976 - 			--  TEST1 - passed  --
-[INFO ] 2025-09-06 19:03:32.977 - *****************************************************************************************
+[INFO ] 2025-11-16 15:24:55.150 - **********************************************************************
+[INFO ] 2025-11-16 15:24:55.169 - 			--  TEST1 - STARTED  --
+[INFO ] 2025-11-16 15:24:55.169 - **********************************************************************
+[INFO ] 2025-11-16 15:25:01.621 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-email']
+[INFO ] 2025-11-16 15:25:01.747 - Entering text bharathsham7171@gmail.com on the edit box UserName
+[INFO ] 2025-11-16 15:25:02.458 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-password']
+[INFO ] 2025-11-16 15:25:02.496 - Entering text Bharath@35 on the edit box Password
+[INFO ] 2025-11-16 15:25:02.632 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-button']
+[INFO ] 2025-11-16 15:25:12.746 - Waiting for an Element to be clickable By.cssSelector: [data-qa='login-button']
+[INFO ] 2025-11-16 15:25:12.809 - Clicking on Element Login
+[INFO ] 2025-11-16 15:25:16.999 - Waiting for Page Load to Complete
+[INFO ] 2025-11-16 15:25:17.014 - Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+[INFO ] 2025-11-16 15:25:17.127 - Getting an attribute Style from an Element HomePage
+[INFO ] 2025-11-16 15:25:17.137 - Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+[INFO ] 2025-11-16 15:25:17.201 - Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//h4/a
+[INFO ] 2025-11-16 15:25:17.325 - Waiting for Element to be InvisibleCategories
+[INFO ] 2025-11-16 15:25:17.420 - Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+[INFO ] 2025-11-16 15:25:17.488 - Waiting for an Element to be clickable By.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+[INFO ] 2025-11-16 15:25:17.610 - Clicking on Element Women
+[INFO ] 2025-11-16 15:25:17.798 - Waiting for an Element to be visibleBy.xpath: //div[@id='Women']//a[contains(@href,'1')]
+[INFO ] 2025-11-16 15:25:17.928 - Waiting for an Element to be clickable By.xpath: //div[@id='Women']//a[contains(@href,'1')]
+[INFO ] 2025-11-16 15:25:18.025 - Clicking on Element Dress
+[INFO ] 2025-11-16 15:25:20.798 - Waiting for Page Load to Complete
+[INFO ] 2025-11-16 15:25:20.844 - Waiting for an Element to be visibleBy.xpath: //h2[@class='title text-center']
+[INFO ] 2025-11-16 15:25:21.113 - Waiting for Element to be Invisible
+[INFO ] 2025-11-16 15:25:21.184 - Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-11-16 15:25:21.293 - Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-11-16 15:25:21.358 - Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-11-16 15:25:21.448 - Waiting for an Element to be clickable By.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-11-16 15:25:21.513 - Click on a WebElement JSsleeveless - view product
+[INFO ] 2025-11-16 15:25:23.045 - Waiting for Page Load to Complete
+[INFO ] 2025-11-16 15:25:23.070 - Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-11-16 15:25:23.418 - Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-11-16 15:25:23.482 - Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-11-16 15:25:23.546 - Waiting for an Element to be clickable By.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-11-16 15:25:23.615 - Clicking on Element 
+[INFO ] 2025-11-16 15:25:23.864 - Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-11-16 15:25:24.513 - Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-11-16 15:25:24.559 - Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-11-16 15:25:24.639 - Waiting for an Element to be clickable By.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-11-16 15:25:24.686 - Clicking on Element 
+[INFO ] 2025-11-16 15:25:24.953 - *****************************************************************************************
+[INFO ] 2025-11-16 15:25:24.953 - 			--  TEST1 - passed  --
+[INFO ] 2025-11-16 15:25:24.955 - *****************************************************************************************
+**********************************************************************
+			--  TEST1 - STARTED  --
+**********************************************************************
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-email']
+Entering text bharathsham7171@gmail.com on the edit box UserName
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-password']
+Entering text Bharath@35 on the edit box Password
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-button']
+Waiting for an Element to be clickable By.cssSelector: [data-qa='login-button']
+Clicking on Element Login
+Waiting for Page Load to Complete
+Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+Getting an attribute Style from an Element HomePage
+Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//h4/a
+Waiting for Element to be InvisibleCategories
+Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+Waiting for an Element to be clickable By.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+Clicking on Element Women
+Waiting for an Element to be visibleBy.xpath: //div[@id='Women']//a[contains(@href,'1')]
+Waiting for an Element to be clickable By.xpath: //div[@id='Women']//a[contains(@href,'1')]
+Clicking on Element Dress
+Waiting for Page Load to Complete
+Waiting for an Element to be visibleBy.xpath: //h2[@class='title text-center']
+Waiting for Element to be Invisible
+Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+Waiting for an Element to be clickable By.xpath: (//a[text()='View Product'])[1]
+Click on a WebElement JSsleeveless - view product
+Waiting for Page Load to Complete
+Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+Waiting for an Element to be clickable By.xpath: //button[normalize-space()='Add to cart']
+Clicking on Element 
+Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+Waiting for an Element to be clickable By.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+Clicking on Element 
+*****************************************************************************************
+			--  TEST1 - passed  --
+*****************************************************************************************
+**********************************************************************
+			--  TEST1 - STARTED  --
+**********************************************************************
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-email']
+Entering text bharathsham7171@gmail.com on the edit box UserName
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-password']
+Entering text Bharath@35 on the edit box Password
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-button']
+Waiting for an Element to be clickable By.cssSelector: [data-qa='login-button']
+Clicking on Element Login
+Waiting for Page Load to Complete
+Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+Getting an attribute Style from an Element HomePage
+Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//h4/a
+Waiting for Element to be InvisibleCategories
+Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+Waiting for an Element to be clickable By.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+Clicking on Element Women
+Waiting for an Element to be visibleBy.xpath: //div[@id='Women']//a[contains(@href,'1')]
+Waiting for an Element to be clickable By.xpath: //div[@id='Women']//a[contains(@href,'1')]
+Clicking on Element Dress
+Waiting for Page Load to Complete
+Waiting for an Element to be visibleBy.xpath: //h2[@class='title text-center']
+Waiting for Element to be Invisible
+Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+Waiting for an Element to be clickable By.xpath: (//a[text()='View Product'])[1]
+Click on a WebElement JSsleeveless - view product
+Waiting for Page Load to Complete
+Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+Waiting for an Element to be clickable By.xpath: //button[normalize-space()='Add to cart']
+Clicking on Element 
+Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+Waiting for an Element to be clickable By.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+Clicking on Element 
+*****************************************************************************************
+			--  TEST1 - passed  --
+*****************************************************************************************
+**********************************************************************
+			--  TEST1 - STARTED  --
+**********************************************************************
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-email']
+Entering text bharathsham7171@gmail.com on the edit box UserName
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-password']
+Entering text Bharath@35 on the edit box Password
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-button']
+*****************************************************************************************
+			--  TEST1 - passed  --
+*****************************************************************************************
+**********************************************************************
+			--  TEST1 - STARTED  --
+**********************************************************************
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-email']
+Entering text bharathsham7171@gmail.com on the edit box UserName
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-password']
+Entering text Bharath@35 on the edit box Password
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-button']
+Waiting for an Element to be clickable By.cssSelector: [data-qa='login-button']
+Clicking on Element Login
+Waiting for Page Load to Complete
+*****************************************************************************************
+			--  TEST1 - passed  --
+*****************************************************************************************
+**********************************************************************
+			--  TEST1 - STARTED  --
+**********************************************************************
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-email']
+Entering text bharathsham7171@gmail.com on the edit box UserName
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-password']
+Entering text Bharath@35 on the edit box Password
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-button']
+Waiting for an Element to be clickable By.cssSelector: [data-qa='login-button']
+Clicking on Element Login
+*****************************************************************************************
+			--  TEST1 - passed  --
+*****************************************************************************************
+**********************************************************************
+			--  TEST1 - STARTED  --
+**********************************************************************
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-email']
+Entering text bharathsham7171@gmail.com on the edit box UserName
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-password']
+Entering text Bharath@35 on the edit box Password
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-button']
+*****************************************************************************************
+			--  TEST1 - passed  --
+*****************************************************************************************
+**********************************************************************
+			--  TEST1 - STARTED  --
+**********************************************************************
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-email']
+Entering text bharathsham7171@gmail.com on the edit box UserName
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-password']
+Entering text Bharath@35 on the edit box Password
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-button']
+Waiting for an Element to be clickable By.cssSelector: [data-qa='login-button']
+Clicking on Element Login
+Waiting for Page Load to Complete
+Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+Getting an attribute Style from an Element HomePage
+Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//h4/a
+Waiting for Element to be InvisibleCategories
+Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+Waiting for an Element to be clickable By.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+Clicking on Element Women
+Waiting for an Element to be visibleBy.xpath: //div[@id='Women']//a[contains(@href,'1')]
+Waiting for an Element to be clickable By.xpath: //div[@id='Women']//a[contains(@href,'1')]
+Clicking on Element Dress
+Waiting for Page Load to Complete
+Waiting for an Element to be visibleBy.xpath: //h2[@class='title text-center']
+Waiting for Element to be Invisible
+Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+Waiting for an Element to be clickable By.xpath: (//a[text()='View Product'])[1]
+Click on a WebElement JSsleeveless - view product
+Waiting for Page Load to Complete
+Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+Waiting for an Element to be clickable By.xpath: //button[normalize-space()='Add to cart']
+Clicking on Element 
+Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+Waiting for an Element to be clickable By.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+Clicking on Element 
+*****************************************************************************************
+			--  TEST1 - passed  --
+*****************************************************************************************
+[INFO ] 2025-11-16 17:26:33.584 - **********************************************************************
+[INFO ] 2025-11-16 17:26:33.634 - 			--  TEST1 - STARTED  --
+[INFO ] 2025-11-16 17:26:33.635 - **********************************************************************
+[INFO ] 2025-11-16 17:26:39.494 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-email']
+[INFO ] 2025-11-16 17:26:39.662 - Entering text bharathsham7171@gmail.com on the edit box UserName
+[INFO ] 2025-11-16 17:26:40.492 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-password']
+[INFO ] 2025-11-16 17:26:40.532 - Entering text Bharath@35 on the edit box Password
+[INFO ] 2025-11-16 17:26:40.793 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-button']
+[INFO ] 2025-11-16 17:26:51.035 - Waiting for an Element to be clickable By.cssSelector: [data-qa='login-button']
+[INFO ] 2025-11-16 17:26:51.177 - Clicking on Element Login
+[INFO ] 2025-11-16 17:26:54.968 - Waiting for Page Load to Complete
+[INFO ] 2025-11-16 17:26:55.002 - Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+[INFO ] 2025-11-16 17:26:55.182 - Getting an attribute Style from an Element HomePage
+[INFO ] 2025-11-16 17:26:55.194 - Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+[INFO ] 2025-11-16 17:26:55.286 - Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//h4/a
+[INFO ] 2025-11-16 17:26:55.428 - Waiting for Element to be InvisibleCategories
+[INFO ] 2025-11-16 17:26:55.475 - Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+[INFO ] 2025-11-16 17:26:55.576 - Waiting for an Element to be clickable By.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+[INFO ] 2025-11-16 17:26:55.645 - Clicking on Element Women
+[INFO ] 2025-11-16 17:26:56.126 - Waiting for an Element to be visibleBy.xpath: //div[@id='Women']//a[contains(@href,'1')]
+[INFO ] 2025-11-16 17:26:56.275 - Waiting for an Element to be clickable By.xpath: //div[@id='Women']//a[contains(@href,'1')]
+[INFO ] 2025-11-16 17:26:56.328 - Clicking on Element Dress
+[INFO ] 2025-11-16 17:27:01.189 - Waiting for Page Load to Complete
+[INFO ] 2025-11-16 17:27:01.232 - *****************************************************************************************
+[INFO ] 2025-11-16 17:27:01.232 - 			--  TEST1 - passed  --
+[INFO ] 2025-11-16 17:27:01.232 - *****************************************************************************************
+**********************************************************************
+			--  TEST1 - STARTED  --
+**********************************************************************
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-email']
+Entering text bharathsham7171@gmail.com on the edit box UserName
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-password']
+Entering text Bharath@35 on the edit box Password
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-button']
+Waiting for an Element to be clickable By.cssSelector: [data-qa='login-button']
+Clicking on Element Login
+Waiting for Page Load to Complete
+*****************************************************************************************
+			--  TEST1 - passed  --
+*****************************************************************************************
+**********************************************************************
+			--  TEST1 - STARTED  --
+**********************************************************************
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-email']
+Entering text bharathsham7171@gmail.com on the edit box UserName
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-password']
+Entering text Bharath@35 on the edit box Password
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-button']
+**********************************************************************
+			--  TEST1 - STARTED  --
+**********************************************************************
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-email']
+Entering text bharathsham7171@gmail.com on the edit box UserName
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-password']
+Entering text Bharath@35 on the edit box Password
+Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-button']
+*****************************************************************************************
+			--  TEST1 - passed  --
+*****************************************************************************************
+**********************************************************************
+			--  TEST1 - STARTED  --
+**********************************************************************
+[INFO ] 2025-11-16 17:52:37.278 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-email']
+[INFO ] 2025-11-16 17:52:38.351 - Entering text bharathsham7171@gmail.com on the edit box UserName
+[INFO ] 2025-11-16 17:52:38.682 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-password']
+[INFO ] 2025-11-16 17:52:38.718 - Entering text Bharath@35 on the edit box Password
+[INFO ] 2025-11-16 17:52:39.216 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-button']
+[INFO ] 2025-11-16 17:52:49.373 - Waiting for an Element to be clickable By.cssSelector: [data-qa='login-button']
+[INFO ] 2025-11-16 17:52:49.409 - Clicking on Element Login
+[INFO ] 2025-11-16 17:53:48.864 - Waiting for Page Load to Complete
+[INFO ] 2025-11-16 17:53:48.930 - Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+[INFO ] 2025-11-16 17:53:49.291 - Getting an attribute Style from an Element HomePage
+[INFO ] 2025-11-16 17:53:49.306 - Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+[INFO ] 2025-11-16 17:53:49.387 - Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//h4/a
+[INFO ] 2025-11-16 17:53:49.544 - Waiting for Element to be InvisibleCategories
+[INFO ] 2025-11-16 17:53:49.593 - Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+[INFO ] 2025-11-16 17:53:49.685 - Waiting for an Element to be clickable By.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+[INFO ] 2025-11-16 17:53:49.758 - Clicking on Element Women
+[INFO ] 2025-11-16 17:53:50.011 - Waiting for an Element to be visibleBy.xpath: //div[@id='Women']//a[contains(@href,'1')]
+[INFO ] 2025-11-16 17:53:50.137 - Waiting for an Element to be clickable By.xpath: //div[@id='Women']//a[contains(@href,'1')]
+[INFO ] 2025-11-16 17:53:50.228 - Clicking on Element Dress
+[INFO ] 2025-11-16 17:53:53.247 - Waiting for Page Load to Complete
+[INFO ] 2025-11-16 17:53:53.283 - Waiting for an Element to be visibleBy.xpath: //h2[@class='title text-center']
+[INFO ] 2025-11-16 17:53:53.485 - Waiting for Element to be Invisible
+[INFO ] 2025-11-16 17:53:53.550 - Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-11-16 17:53:53.722 - Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-11-16 17:53:53.768 - Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-11-16 17:53:53.826 - Waiting for an Element to be clickable By.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-11-16 17:53:53.885 - Click on a WebElement JSsleeveless - view product
+[INFO ] 2025-11-16 17:53:57.330 - Waiting for Page Load to Complete
+[INFO ] 2025-11-16 17:53:57.353 - Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-11-16 17:53:57.516 - Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-11-16 17:53:57.574 - Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-11-16 17:53:57.667 - Waiting for an Element to be clickable By.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-11-16 17:53:57.715 - Clicking on Element 
+[INFO ] 2025-11-16 17:53:57.831 - Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-11-16 17:53:58.458 - Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-11-16 17:53:58.491 - Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-11-16 17:53:58.576 - Waiting for an Element to be clickable By.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-11-16 17:53:58.612 - Clicking on Element 
+*****************************************************************************************
+			--  TEST1 - passed  --
+*****************************************************************************************
+**********************************************************************
+			--  TEST1 - STARTED  --
+**********************************************************************
+[INFO ] 2025-11-16 18:00:05.038 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-email']
+[INFO ] 2025-11-16 18:00:05.183 - Entering text bharathsham7171@gmail.com on the edit box UserName
+[INFO ] 2025-11-16 18:00:05.609 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-password']
+[INFO ] 2025-11-16 18:00:05.699 - Entering text Bharath@35 on the edit box Password
+[INFO ] 2025-11-16 18:00:05.939 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-button']
+[INFO ] 2025-11-16 18:00:16.089 - Waiting for an Element to be clickable By.cssSelector: [data-qa='login-button']
+[INFO ] 2025-11-16 18:00:16.154 - Clicking on Element Login
+[INFO ] 2025-11-16 18:00:38.163 - Waiting for Page Load to Complete
+[INFO ] 2025-11-16 18:00:38.213 - Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+[INFO ] 2025-11-16 18:00:38.493 - Getting an attribute Style from an Element HomePage
+[INFO ] 2025-11-16 18:00:38.514 - Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+[INFO ] 2025-11-16 18:00:38.624 - Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//h4/a
+[INFO ] 2025-11-16 18:00:38.782 - Waiting for Element to be InvisibleCategories
+[INFO ] 2025-11-16 18:00:38.832 - Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+[INFO ] 2025-11-16 18:00:38.927 - Waiting for an Element to be clickable By.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+[INFO ] 2025-11-16 18:00:39.010 - Clicking on Element Women
+[INFO ] 2025-11-16 18:00:39.361 - Waiting for an Element to be visibleBy.xpath: //div[@id='Women']//a[contains(@href,'1')]
+[INFO ] 2025-11-16 18:00:39.513 - Waiting for an Element to be clickable By.xpath: //div[@id='Women']//a[contains(@href,'1')]
+[INFO ] 2025-11-16 18:00:39.616 - Clicking on Element Dress
+[INFO ] 2025-11-16 18:00:42.660 - Waiting for Page Load to Complete
+[INFO ] 2025-11-16 18:00:42.723 - Waiting for an Element to be visibleBy.xpath: //h2[@class='title text-center']
+[INFO ] 2025-11-16 18:00:42.998 - Waiting for Element to be Invisible
+[INFO ] 2025-11-16 18:00:43.086 - Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-11-16 18:00:43.205 - Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-11-16 18:00:43.269 - Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-11-16 18:00:43.360 - Waiting for an Element to be clickable By.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-11-16 18:00:43.450 - Click on a WebElement JSsleeveless - view product
+[INFO ] 2025-11-16 18:00:45.713 - Waiting for Page Load to Complete
+[INFO ] 2025-11-16 18:00:46.454 - Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-11-16 18:00:47.069 - Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-11-16 18:00:47.127 - Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-11-16 18:00:47.218 - Waiting for an Element to be clickable By.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-11-16 18:00:47.275 - Clicking on Element 
+[INFO ] 2025-11-16 18:00:47.443 - Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-11-16 18:00:48.141 - Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-11-16 18:00:48.219 - Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-11-16 18:00:48.310 - Waiting for an Element to be clickable By.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-11-16 18:00:48.359 - Clicking on Element 
+*****************************************************************************************
+			--  TEST1 - passed  --
+*****************************************************************************************
+**********************************************************************
+			--  TEST1 - STARTED  --
+**********************************************************************
+[INFO ] 2025-11-17 22:57:46.122 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-email']
+[INFO ] 2025-11-17 22:57:46.350 - Entering text bharathsham7171@gmail.com on the edit box UserName
+[INFO ] 2025-11-17 22:57:47.662 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-password']
+[INFO ] 2025-11-17 22:57:47.693 - Entering text Bharath@35 on the edit box Password
+[INFO ] 2025-11-17 22:57:47.912 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-button']
+[INFO ] 2025-11-17 22:57:58.018 - Waiting for an Element to be clickable By.cssSelector: [data-qa='login-button']
+[INFO ] 2025-11-17 22:57:58.092 - Clicking on Element Login
+[INFO ] 2025-11-17 22:58:02.439 - Waiting for Page Load to Complete
+[INFO ] 2025-11-17 22:58:02.501 - Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+[INFO ] 2025-11-17 22:58:02.603 - Getting an attribute Style from an Element HomePage
+[INFO ] 2025-11-17 22:58:02.610 - Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+[INFO ] 2025-11-17 22:58:02.672 - Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//h4/a
+[INFO ] 2025-11-17 22:58:02.775 - Waiting for Element to be InvisibleCategories
+[INFO ] 2025-11-17 22:58:02.820 - Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+[INFO ] 2025-11-17 22:58:02.882 - Waiting for an Element to be clickable By.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+[INFO ] 2025-11-17 22:58:02.926 - Clicking on Element Women
+[INFO ] 2025-11-17 22:58:03.026 - Waiting for an Element to be visibleBy.xpath: //div[@id='Women']//a[contains(@href,'1')]
+[INFO ] 2025-11-17 22:58:03.794 - Waiting for an Element to be clickable By.xpath: //div[@id='Women']//a[contains(@href,'1')]
+[INFO ] 2025-11-17 22:58:04.107 - Clicking on Element Dress
+[INFO ] 2025-11-17 22:58:06.693 - Waiting for Page Load to Complete
+[INFO ] 2025-11-17 22:58:06.725 - Waiting for an Element to be visibleBy.xpath: //h2[@class='title text-center']
+[INFO ] 2025-11-17 22:58:06.856 - Waiting for Element to be Invisible
+[INFO ] 2025-11-17 22:58:06.944 - Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-11-17 22:58:07.046 - Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-11-17 22:58:07.129 - Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-11-17 22:58:07.237 - Waiting for an Element to be clickable By.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-11-17 22:58:07.280 - Click on a WebElement JSsleeveless - view product
+[INFO ] 2025-11-17 22:58:09.756 - Waiting for Page Load to Complete
+[INFO ] 2025-11-17 22:58:09.805 - Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-11-17 22:58:10.018 - Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-11-17 22:58:10.074 - Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-11-17 22:58:10.177 - Waiting for an Element to be clickable By.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-11-17 22:58:10.248 - Clicking on Element 
+[INFO ] 2025-11-17 22:58:10.427 - Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-11-17 22:58:11.818 - Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-11-17 22:58:11.879 - Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-11-17 22:58:11.956 - Waiting for an Element to be clickable By.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-11-17 22:58:12.063 - Clicking on Element 
+*****************************************************************************************
+			--  TEST1 - passed  --
+*****************************************************************************************
+*****************************************************************************************
+			--  TEST1 - STARTED  --
+*****************************************************************************************
+[INFO ] 2025-12-13 01:43:17.292 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-email']
+[INFO ] 2025-12-13 01:43:17.555 - Entering text bharathsham7171@gmail.com on the edit box UserName
+[INFO ] 2025-12-13 01:43:18.684 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-password']
+[INFO ] 2025-12-13 01:43:18.729 - Entering text Bharath@35 on the edit box Password
+[INFO ] 2025-12-13 01:43:19.028 - Waiting for an Element to be visibleBy.cssSelector: [data-qa='login-button']
+[INFO ] 2025-12-13 01:43:29.228 - Waiting for an Element to be clickable By.cssSelector: [data-qa='login-button']
+[INFO ] 2025-12-13 01:43:29.433 - Clicking on Element Login
+[INFO ] 2025-12-13 01:43:29.711 - Waiting for Page Load to Complete
+[INFO ] 2025-12-13 01:43:34.387 - Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+[INFO ] 2025-12-13 01:43:35.247 - Getting an attribute Style from an Element HomePage
+[INFO ] 2025-12-13 01:43:35.294 - Waiting for an Element to be visibleBy.xpath: //a[text()=' Home']
+[INFO ] 2025-12-13 01:43:35.499 - Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//h4/a
+[INFO ] 2025-12-13 01:43:35.688 - Waiting for Element to be InvisibleCategories
+[INFO ] 2025-12-13 01:43:35.768 - Waiting for an Element to be visibleBy.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+[INFO ] 2025-12-13 01:43:35.855 - Waiting for an Element to be clickable By.xpath: //div[@id='accordian']//a[contains(@href,'Women')]
+[INFO ] 2025-12-13 01:43:35.918 - Clicking on Element Women
+[INFO ] 2025-12-13 01:43:36.089 - Waiting for an Element to be visibleBy.xpath: //div[@id='Women']//a[contains(@href,'1')]
+[INFO ] 2025-12-13 01:43:36.358 - Waiting for an Element to be clickable By.xpath: //div[@id='Women']//a[contains(@href,'1')]
+[INFO ] 2025-12-13 01:43:36.452 - Clicking on Element Dress
+[INFO ] 2025-12-13 01:43:37.880 - Waiting for Page Load to Complete
+[INFO ] 2025-12-13 01:43:37.941 - Waiting for an Element to be visibleBy.xpath: //h2[@class='title text-center']
+[INFO ] 2025-12-13 01:43:39.297 - Waiting for Element to be Invisible
+[INFO ] 2025-12-13 01:43:39.354 - Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-12-13 01:43:39.448 - Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-12-13 01:43:39.532 - Waiting for an Element to be visibleBy.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-12-13 01:43:39.618 - Waiting for an Element to be clickable By.xpath: (//a[text()='View Product'])[1]
+[INFO ] 2025-12-13 01:43:39.703 - Click on a WebElement JSsleeveless - view product
+[INFO ] 2025-12-13 01:43:41.774 - Waiting for Page Load to Complete
+[INFO ] 2025-12-13 01:43:41.833 - Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-12-13 01:43:41.949 - Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-12-13 01:43:41.998 - Waiting for an Element to be visibleBy.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-12-13 01:43:42.080 - Waiting for an Element to be clickable By.xpath: //button[normalize-space()='Add to cart']
+[INFO ] 2025-12-13 01:43:42.118 - Clicking on Element 
+[INFO ] 2025-12-13 01:43:42.217 - Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-12-13 01:43:42.898 - Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-12-13 01:43:42.959 - Waiting for an Element to be visibleBy.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-12-13 01:43:43.043 - Waiting for an Element to be clickable By.xpath: //div[@class='modal-content']//button[contains(@class,'btn-success')]
+[INFO ] 2025-12-13 01:43:43.090 - Clicking on Element 
+*****************************************************************************************
+			--  TEST1 - passed  --
+*****************************************************************************************

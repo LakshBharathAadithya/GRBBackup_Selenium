@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+    <Appenders>
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="[%-5level] %d{yyyy-MM-dd HH:mm:ss.SSS} - %msg%n"/>
+            <MarkerFilter marker="BANNER" onMatch="DENY" onMismatch="ACCEPT"/>
+        </Console>
+
+        <!-- Banner Console -->
+        <Console name="BannerConsole" target="SYSTEM_OUT">
+            <PatternLayout pattern="%msg%n"/>
+            <MarkerFilter marker="BANNER" onMatch="ACCEPT" onMismatch="DENY"/>
+        </Console>
+
+        <Routing name="BannerRoutingAppender">
+            <Routes pattern="$${ctx:logFilename}">
+                <Route>
+                    <RollingFile name="BannerRolling-${ctx:logFilename}"
+                                 fileName="test-output/logs/${ctx:logFilename}.log"
+                                 filePattern="logs/$${date:yyyy-MM}/app-%d{MM-dd-yyyy}-%i.log.gz"
+                                 append="true">
+                        <PatternLayout pattern="%msg%n"/>
+                        <MarkerFilter marker="BANNER" onMatch="ACCEPT" onMismatch="DENY"/>
+                        <SizeBasedTriggeringPolicy size="10 MB" />
+                    </RollingFile>
+                </Route>
+            </Routes>
+        </Routing>
+
+        <Routing name="RoutingAppender">
+            <Routes pattern="$${ctx:logFilename}">
+                <Route>
+                    <RollingFile name="Rolling-${ctx:logFilename}"
+                                 fileName="test-output/logs/${ctx:logFilename}.log" filePattern="logs/$${date:yyyy-MM}/app-%d{MM-dd-yyyy}-%i.log.gz"
+                                 append="true">
+                        <PatternLayout pattern="[%-5level] %d{yyyy-MM-dd HH:mm:ss.SSS} - %msg%n"/>
+                        <MarkerFilter marker="BANNER" onMatch="DENY" onMismatch="ACCEPT"/>
+                        <SizeBasedTriggeringPolicy size="10 MB" />
+                    </RollingFile>
+                </Route>
+            </Routes>
+        </Routing>
+    </Appenders>
+
+
+    <Loggers>
+        <Root level="trace">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="BannerConsole"/>
+            <AppenderRef ref="RoutingAppender"/>
+            <AppenderRef ref="BannerRoutingAppender"/>
+        </Root>
+    </Loggers>
+</Configuration>

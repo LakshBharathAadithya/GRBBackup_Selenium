@@ -37,8 +37,8 @@ public class EditBoxActions {
      * @param text - pass the text
      */
     public EditBoxActions fillText(String text) {
+        waitForElementToBeVisible(this.locator);
         Logutils.info("Entering text "+text+" on the edit box "+this.description);
-        waitForElementToBeClickable(this.locator);
         this.element.clear();
         this.element.sendKeys(text);
         return this;

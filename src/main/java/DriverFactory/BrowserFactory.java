@@ -35,6 +35,8 @@ public enum BrowserFactory {
             prefs.put("autofill.profile_enabled", "false");
 
             options.setExperimentalOption("prefs", prefs);
+            options.setExperimentalOption("excludeSwitches", new String[]{"enable-automation"});
+            options.setExperimentalOption("useAutomationExtension", false);
             options.addArguments("--disable-extensions");
             options.addArguments("--disable-infobars");
             options.addArguments("--disable-notifications");

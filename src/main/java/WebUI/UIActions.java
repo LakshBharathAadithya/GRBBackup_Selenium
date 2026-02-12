@@ -2,11 +2,16 @@ package WebUI;
 
 import DriverFactory.DriverManager;
 import Utils.Logutils;
+import lombok.extern.java.Log;
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.support.ui.Wait;
+
+import java.util.List;
+import java.util.stream.Collectors;
 
 import static WebUI.Waitutils.*;
 
@@ -19,6 +24,7 @@ public class UIActions {
     private String description;
     private WebElement element;
     private WebDriver driver;
+    private List<WebElement> webElements;
 
     public UIActions() {
         this.driver = DriverManager.getInstance().getDriver();
@@ -31,12 +37,22 @@ public class UIActions {
         this.locator = locator;
         this.description = description;
         this.element = this.driver.findElement(locator);
+        this.webElements = this.element.findElements(locator);
         return this;
     }
 
     public UIActions element(By locator,  String description){
+        Waitutils.waitUntilJsQueryLoad();
+        Waitutils.waitForElementToBeVisible(locator);
         this.setElement(locator, description);
         return this;
+    }
+
+    public WebElement getElement(By locator,  String description) {
+        Waitutils.waitUntilJsQueryLoad();
+        Waitutils.waitForElementToBeVisible(locator);
+        this.setElement(locator, description);
+        return this.element;
     }
 
 
@@ -73,23 +89,23 @@ public class UIActions {
 
 
     public UIActions click() {
-        Logutils.info("Clicking on Element "+ this.description);
         Waitutils.waitForElementToBeClickable(this.locator);
+        Logutils.info("Clicking on Element "+ this.description);
         this.element.click();
         return this;
     }
 
     public UIActions doubleClick() {
-        Logutils.info("Double-Clicking on Element "+ this.description);
         Waitutils.waitForElementToBeClickable(this.locator);
+        Logutils.info("Double-Clicking on Element "+ this.description);
         Actions actions = new Actions(this.driver);
         actions.doubleClick(this.element).perform();
         return this;
     }
 
     public UIActions jsClick() {
-        Logutils.info("Click on a WebElement JS"+ this.description);
         Waitutils.waitForElementToBeClickable(this.locator);
+        Logutils.info("Click on a WebElement JS"+ this.description);
         JavascriptExecutor js = getJavaScriptExecutor();
         js.executeScript("arguments[0].scrollIntoView(true);", this.element);
         js.executeScript("arguments[0].click();", this.element);
@@ -97,8 +113,8 @@ public class UIActions {
     }
 
     public UIActions scrollTo() {
-        Logutils.info("Scrolling on Element "+ this.description);
         Waitutils.waitForElementToBeVisible(this.locator);
+        Logutils.info("Scrolling on Element "+ this.description);
         JavascriptExecutor js = getJavaScriptExecutor();
         js.executeScript("arguments[0].scrollIntoView(true);", this.element);
         return this;
@@ -113,8 +129,8 @@ public class UIActions {
 
 
     public UIActions scrollTo(int X, int Y) {
-        Logutils.info("Scrolling on Element "+ this.description);
         Waitutils.waitForElementToBeVisible(this.locator);
+        Logutils.info("Scrolling on Element "+ this.description);
         JavascriptExecutor js = getJavaScriptExecutor();
         js.executeScript("window.scrollTo(" + X + "," + Y + ");;", this.element);
         return this;
@@ -131,6 +147,9 @@ public class UIActions {
     }
 
     public String getAttribute(String attributeName) {
+        Logutils.info("Getting an attribute " + attributeName +" from an Element "+ this.description);
+        Waitutils.waitUntilJsQueryLoad();
+        Waitutils.waitForElementToBeVisible(this.locator);
         return this.element.getAttribute(attributeName);
     }
 
@@ -144,6 +163,7 @@ public class UIActions {
     }
 
     public UIActions waitForPageLoad() {
+        Logutils.info("Waiting for Page Load to Complete");
         Waitutils.waitForPageLoad();
         return this;
     }
@@ -156,6 +176,38 @@ public class UIActions {
     public UIActions waitForElementToBeVisible() {
         Waitutils.waitForElementToBeVisible(this.locator);
         return this;
+    }
+
+    public List<String> getAllTextContents() {
+        return this.webElements
+                .stream()
+                .map(e -> e.getAttribute("textContent").trim())
+                .toList();
+    }
+
+    public void waitForAdsToDisappear(By locator) {
+        Logutils.info("Waiting for Element to be Invisible"+ this.description);
+        Waitutils.waitForInvisibleOfElement(locator);
+    }
+
+    public UIActions ScrollIntoElement() {
+        Logutils.info("Scrolling on Element "+ this.description);
+        JavascriptExecutor js = Waitutils.getJavaScriptExecutor();
+        js.executeScript("arguments[0].scrollIntoView(true);", this.element);
+        return this;
+    }
+
+    public UIActions highlightElement(){
+        Logutils.info("Highlighting Element "+ this.description);
+        JavascriptExecutor js = Waitutils.getJavaScriptExecutor();
+        js.executeScript("arguments[0].style.border='3px solid red';", this.element);
+        return this;
+    }
+
+    public String getTextJS() {
+        Logutils.info("Getting text using js of an element "+ this.description);
+        JavascriptExecutor js = Waitutils.getJavaScriptExecutor();
+        return  (String)js.executeScript("return arguments[0].innerText;", this.element);
     }
 
 
